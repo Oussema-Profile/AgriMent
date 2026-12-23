@@ -11,8 +11,6 @@ AI-assisted decision platform for French farmers: analyse a plot, pick a crop, c
 ![Qdrant](https://img.shields.io/badge/Qdrant-vector%20DB-DC244C)
 ![Expo](https://img.shields.io/badge/Expo-React%20Native-000020?logo=expo&logoColor=white)
 
-> Team project. [Author name], [your role, fill in].
-
 ## Overview
 
 AgriMent follows a farmer through one journey: sign up and draw a plot, get a ranked list of crops for that plot, compare three financial scenarios, confirm a decision, then receive daily advice and sell what is produced. Each step is handled by its own FastAPI service (an "agent"), and the web frontend ties them together.
@@ -25,8 +23,6 @@ The repository holds two applications:
 | `Mobile-AgriMent/` | Expo (React Native) mobile app with its own FastAPI backend for pest detection from photos |
 
 ## Demo
-
-**Demo video:** [add the link here] (file location if small: `docs/demo/agriment-demo.mp4`, see [docs/demo/README.md](docs/demo/README.md)).
 
 | | |
 |---|---|
@@ -193,4 +189,4 @@ Splitting the product into one service per agent, each with its own README, port
 
 ## Author
 
-[Your name] · [LinkedIn](https://www.linkedin.com/in/your-profile) · [GitHub](https://github.com/Oussema-Profile) · [email]
+**Oussema Elloumi** - [LinkedIn](https://www.linkedin.com/in/oussema-elloumi-605b33307/) - [email](oussema.elloumi@enetcom.u-sfax.tn)
