@@ -72,9 +72,9 @@ Source: [docs/diagrams/architecture.mmd](docs/diagrams/architecture.mmd). A long
 
 ## Farmer journey (state machine)
 
-![State machine](docs/diagrams/state-machine.svg)
+![State machine](docs/diagrams/farmer-journey.svg)
 
-Source: [docs/diagrams/state-machine.mmd](docs/diagrams/state-machine.mmd). The state is stored in `farmer_decisions.statut` and inferred from which upstream rows exist.
+Source: [docs/diagrams/farmer-journey.mmd](docs/diagrams/state-machine.mmd). The state is stored in `farmer_decisions.statut` and inferred from which upstream rows exist.
 
 ## Communication
 
