@@ -1,15 +1,11 @@
-flowchart TB
+flowchart LR
     S1["<b>1. Onboarding</b><br/>onboarding<br/><i>Auth</i>"]
-    S2["<b>2. Plot selected</b><br/>terrain_selectionne<br/><i>Auth: terrains</i>"]
-    S3["<b>3. Analysis done</b><br/>analyse_terminee<br/><i>Agriculture: land_profiles, crop_recommendations</i>"]
-    S4["<b>4. Scenarios proposed</b><br/>scenarios_proposes<br/><i>Business: business_scenarios</i>"]
-    S5["<b>5. Decision confirmed</b><br/>decision_confirmee<br/><i>Business: farmer_decisions</i>"]
-    S6["<b>6. Active follow-up</b><br/>suivi_actif<br/><i>Monitoring</i>"]
-    S1 -->|"plot saved"| S2
-    S2 -->|"analysis run"| S3
-    S3 -->|"scenarios generated"| S4
-    S4 -->|"farmer confirms"| S5
-    S5 -->|"monitoring takes over"| S6
+    S2["<b>2. Plot<br/>selected</b><br/>terrain_<br/>selectionne<br/><i>Auth</i>"]
+    S3["<b>3. Analysis<br/>done</b><br/>analyse_<br/>terminee<br/><i>Agriculture</i>"]
+    S4["<b>4. Scenarios<br/>proposed</b><br/>scenarios_<br/>proposes<br/><i>Business</i>"]
+    S5["<b>5. Decision<br/>confirmed</b><br/>decision_<br/>confirmee<br/><i>Business</i>"]
+    S6["<b>6. Active<br/>follow-up</b><br/>suivi_<br/>actif<br/><i>Monitoring</i>"]
+    S1 --> S2 --> S3 --> S4 --> S5 --> S6
 
     classDef a fill:#e8f5e9,stroke:#2e7d32,color:#1b3a1d,stroke-width:1.5px
     classDef b fill:#fff3e0,stroke:#ef6c00,color:#4a2a00,stroke-width:1.5px
