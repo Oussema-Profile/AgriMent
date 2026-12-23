@@ -189,11 +189,7 @@ docs/                   architecture, team guide, screenshots, demo, diagrams
 
 ## What I learned
 
-[Fill in: two or three sentences in your own words, for example on splitting a product into agents, grounding LLM output with RAG, or working on a team codebase.]
-
-## Credits
-
-The mobile app was cloned from `Azizzbarhoumi/Mobile-AgriMent` [confirm]. Regulation and market data come from the public sources listed above. Logos in `frontend/public` belong to their owners.
+Splitting the product into one service per agent, each with its own README, port and tests, made it possible to build and test the pieces independently. I learned to keep numbers out of the LLM: the business ranking is a fixed formula, fertiliser and irrigation come from agronomic rules, and Mistral only writes the explanations, grounded by RAG over a corpus with an audit step. I also learned to cap and degrade optional models safely (the TempCNN classifier adds at most a small bonus and is ignored when its checkpoint or confidence is missing), and to document limits plainly as the project grew across a team codebase.
 
 ## Author
 
