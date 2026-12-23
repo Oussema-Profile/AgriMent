@@ -1,7 +1,19 @@
-stateDiagram-v2
-    [*] --> onboarding
-    onboarding --> terrain_selectionne: plot saved
-    terrain_selectionne --> analyse_terminee: land profile and crop recommendations
-    analyse_terminee --> scenarios_proposes: business scenarios generated
-    scenarios_proposes --> decision_confirmee: farmer confirms
-    decision_confirmee --> suivi_actif: monitoring takes over
+flowchart TB
+    S1["<b>1. Onboarding</b><br/>onboarding<br/><i>Auth</i>"]
+    S2["<b>2. Plot selected</b><br/>terrain_selectionne<br/><i>Auth: terrains</i>"]
+    S3["<b>3. Analysis done</b><br/>analyse_terminee<br/><i>Agriculture: land_profiles, crop_recommendations</i>"]
+    S4["<b>4. Scenarios proposed</b><br/>scenarios_proposes<br/><i>Business: business_scenarios</i>"]
+    S5["<b>5. Decision confirmed</b><br/>decision_confirmee<br/><i>Business: farmer_decisions</i>"]
+    S6["<b>6. Active follow-up</b><br/>suivi_actif<br/><i>Monitoring</i>"]
+    S1 -->|"plot saved"| S2
+    S2 -->|"analysis run"| S3
+    S3 -->|"scenarios generated"| S4
+    S4 -->|"farmer confirms"| S5
+    S5 -->|"monitoring takes over"| S6
+
+    classDef a fill:#e8f5e9,stroke:#2e7d32,color:#1b3a1d,stroke-width:1.5px
+    classDef b fill:#fff3e0,stroke:#ef6c00,color:#4a2a00,stroke-width:1.5px
+    classDef c fill:#e3f2fd,stroke:#1565c0,color:#0d2a4a,stroke-width:1.5px
+    class S1,S2 a
+    class S3,S4,S5 b
+    class S6 c
