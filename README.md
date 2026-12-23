@@ -22,8 +22,8 @@ The repository holds two applications:
 | `backend/` + `frontend/` | AgriAdvisor web platform: six backend services, React frontend, PostgreSQL schema |
 | `Mobile-AgriMent/` | Expo (React Native) mobile app with its own FastAPI backend for pest detection from photos |
 
-## Demo
-
+## 🎥 Project Demonstration
+https://github.com/user-attachments/assets/2be1942f-c85f-4642-8ed8-4839ccd41bf1
 | | |
 |---|---|
 | ![Landing page](docs/screenshots/landing.png) | ![Marketplace](docs/screenshots/marketplace.png) |
