@@ -1,0 +1,24 @@
+flowchart TD
+    FE["Web frontend<br/>React 19 + TanStack Router"]
+    MOB["Mobile app<br/>Expo / React Native"]
+    FE --> AUTH["Auth :8001<br/>JWT, roles, plots"]
+    FE --> AGR["Agriculture :8002<br/>parcel, soil, NDVI, top 5 crops"]
+    FE --> BUS["Business :8000<br/>3 scenarios, decision"]
+    FE --> MON["Monitoring :8003<br/>LangGraph daily briefing"]
+    FE --> WST["Waste :8004<br/>residue knowledge base"]
+    FE --> REG["Regulation :8005<br/>hybrid RAG, subsidies"]
+    AGR --> EXT1["Cadastre IGN, RPG, Sentinel-2,<br/>SoilGrids, Open-Meteo"]
+    AGR --> CH[("Chroma<br/>HAL/INRAE corpus")]
+    BUS --> EXT2["Agreste, FranceAgriMer,<br/>FAOSTAT"]
+    REG --> QD[("Qdrant")]
+    MON --> EXT3["Open-Meteo"]
+    AGR --> LLM["Mistral"]
+    BUS --> LLM
+    MON --> LLM
+    REG --> LLM
+    AUTH --> PG[("PostgreSQL + PostGIS")]
+    AGR --> PG
+    BUS --> PG
+    MOB --> MAPI["Mobile FastAPI backend"]
+    MAPI --> VIS["Vision API (Gemma, Mistral or Qwen)"]
+    MAPI --> SQL[("SQLite")]

@@ -1,0 +1,7 @@
+stateDiagram-v2
+    [*] --> onboarding
+    onboarding --> terrain_selectionne: plot saved
+    terrain_selectionne --> analyse_terminee: land profile and crop recommendations
+    analyse_terminee --> scenarios_proposes: business scenarios generated
+    scenarios_proposes --> decision_confirmee: farmer confirms
+    decision_confirmee --> suivi_actif: monitoring takes over
