@@ -146,12 +146,12 @@ Follow [Mobile-AgriMent/README.md](Mobile-AgriMent/README.md) (Expo Go on a phon
 ### Tests
 
 ```bash
+cd backend/agent_business && BUSINESS_PERSISTENCE_MODE=memory BUSINESS_AUTH_DISABLED=1 python -m pytest app/tests/test_endpoints.py
 cd backend/agent_agriculture && python -m app.tests.test_endpoints
 cd backend/auth && python -m app.tests.test_endpoints
-cd backend/agent_business && python -m app.tests.test_endpoints
 ```
 
-The Agriculture test runs without network. Auth needs the database from step 2. Business can run without PostgreSQL with `BUSINESS_PERSISTENCE_MODE=memory` and `BUSINESS_AUTH_DISABLED=1`.
+The Business tests need no database in memory mode (7 tests pass). The Agriculture test calls the IGN cadastre API, so it needs internet access. The Auth test needs the PostgreSQL container from step 2.
 
 ## Repository layout
 

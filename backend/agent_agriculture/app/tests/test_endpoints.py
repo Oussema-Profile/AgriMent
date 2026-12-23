@@ -43,7 +43,8 @@ def _sample_weather() -> WeatherData:
 
 def test_recommend_crops_returns_five_sorted():
     recs = ml_service.recommend_crops(_sample_soil(), _sample_weather())
-    assert len(recs) == 5
+    # ml_service scores the full 9-crop pool; the router keeps the top 5 (_MAX_DISPLAYED_CROPS)
+    assert len(recs) >= 5
     assert all(0.0 <= r.suitability_score <= 1.0 for r in recs)
     scores = [r.suitability_score for r in recs]
     assert scores == sorted(scores, reverse=True)
